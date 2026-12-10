@@ -33,9 +33,9 @@ Written English requirements and acceptance criteria → synthetic, isolated pro
 
 ### Boundaries and eligibility
 
-No production enterprise history, compliance certificate, customer endorsement, uptime guarantee, live proprietary integration, or completed sale is implied. Level 1-7 are internal grouping names. **The freelance portfolio is separate from AERON and unrelated Iran-specific projects** and has no Brain/agent/server integration.
+No production enterprise history, compliance certificate, customer endorsement, uptime guarantee, live proprietary integration, or completed sale is implied. Level 1-7 are internal grouping names. **The freelance portfolio is separate from AERON's internal products** and has no Brain, agent or server integration.
 
-The engineering owner operates in Iran. All engagements require appropriate contracting, source/IP rights, export/sanctions, data and lawful-payment review. Communication is asynchronous written English only; no phone/video meetings.
+Each engagement is assessed individually for lawful contracting, source/IP rights, applicable sanctions/export controls, customer data protection and payment-provider requirements. No work, source transfer, IP transfer or payment proceeds unless the specific engagement and payment route are verified lawful. Communication is asynchronous written English only; no phone/video meetings.
 
 **Portfolio:** https://github.com/arazvera-technologies/arazvera-engineering-portfolio
 **Full public catalog:** [Engineering catalog, Levels 1-7](../catalog/ARAZVERA_Engineering_Catalog_Levels_1_to_7_20261111.md)
