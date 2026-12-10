@@ -137,6 +137,6 @@ Send **a short written brief** including the problem, current stack, redacted ex
 
 ### Scope, rights and honesty
 
-Nothing here represents a completed customer production rollout, independent security/compliance certification, guaranteed SLA, achieved sales, or a promise that API credentials alone make every system production-ready. Additional development, integration, legal/IP review, threat analysis, security testing and buyer acceptance may be necessary. The freelance portfolio is **strictly separate from AERON and Iran-specific projects**, with no technical connections among them.
+Nothing here represents a completed customer production rollout, independent security/compliance certification, guaranteed SLA, achieved sales, or a promise that API credentials alone make every system production-ready. Additional development, integration, legal/IP review, threat analysis, security testing and buyer acceptance may be necessary. The freelance portfolio is **strictly separate from AERON's internal products**, with no Brain, agent or server integration.
 
-The engineering owner operates in Iran. Any engagement must be permitted under applicable sanctions/export controls, licensing, privacy/data, contracting and lawful-payment requirements. Collaboration is in **asynchronous written English**.
+Each proposed engagement is assessed individually for lawful contracting, applicable sanctions/export controls, licensing and IP rights, privacy/data obligations, and payment-provider requirements. No work, source transfer, IP transfer or payment proceeds unless the specific engagement and payment route are verified lawful. Collaboration is in **asynchronous written English**.

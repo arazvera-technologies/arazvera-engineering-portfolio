@@ -2,7 +2,7 @@
 
 **Public capability catalog | 11 November 2026 | Independent client projects**
 
-We offer scoped Python engineering, API integrations, recovery tests and source-private product adaptation. **Level 1-7 are internal labels, not external certifications.** All evidence below is from synthetic/local or hosted engineering labs, not live customer production. The freelance product portfolio, Iran-specific projects and AERON are separate. No portfolio product is connected to AERON.
+We offer scoped Python engineering, API integrations, recovery tests and source-private product adaptation. **Level 1-7 are internal labels, not external certifications.** All evidence below is from synthetic/local or hosted engineering labs, not live customer production. The freelance product portfolio and AERON's internal products are separate. No Brain, agent or server integration is included.
 
 | Tier | What a buyer can scope | Current evidence and limits | Detail |
 | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ We offer scoped Python engineering, API integrations, recovery tests and source-
 
 **Readiness:** Available for technical review and scope negotiation. Not every module is production-ready, sale-cleared, customer-accepted or a minor configuration change away from deployment. Real IAM, regulated data, independent security testing, recovery objectives and integrations may require substantial additional work.
 
-**Disclosure:** No private source, archives, API keys, personal customer data or hidden deployment access is offered in this public catalog. Every cross-border engagement must comply with applicable contracting, licensing, export/sanctions, data and lawful-payment rules. The owner works from Iran; engagement is asynchronous written English, not phone/video interviews.
+**Disclosure:** No private source, archives, API keys, personal customer data or hidden deployment access is offered in this public catalog. Each proposed cross-border engagement is assessed individually for lawful contracting, licensing and IP rights, applicable sanctions/export controls, customer data protection and payment-provider requirements. No work, source transfer, IP transfer or payment proceeds unless the specific engagement and payment route are verified lawful. Engagement is asynchronous written English, not phone/video interviews.
 
 **Contact:** contact.arazvera@gmail.com
 [Public engineering profile](../resumes/ARAZVERA_Public_Engineering_Profile_Levels_1_to_7_20261111.md) · [Portfolio home](../README.md) · [GitHub organization](https://github.com/arazvera-technologies)

@@ -57,9 +57,9 @@ To request a proposal, email **contact.arazvera@gmail.com** with: (1) the busine
 
 ### Claims and delivery boundaries
 
-The portfolio documents **laboratory-tested capabilities**, not completed customer deployments, independent accreditations, endorsements, guaranteed uptime, or universal production readiness. Level 1–7 are internal service categories, not professional certifications. Client-owned server, approved APIs, credentials and licenses are required for integration; additional engineering, security review and real-environment acceptance may be substantial. Private source is not published. The freelance portfolio remains entirely separate from **AERON** and unrelated Iran-focused projects.
+The portfolio documents **laboratory-tested capabilities**, not completed customer deployments, independent accreditations, endorsements, guaranteed uptime, or universal production readiness. Level 1–7 are internal service categories, not professional certifications. Client-owned server, approved APIs, credentials and licenses are required for integration; additional engineering, security review and real-environment acceptance may be substantial. Private source is not published. The freelance portfolio remains entirely separate from **AERON** and its internal products, with no Brain, agent or server integration.
 
-The engineering owner operates in Iran. Any engagement requires lawful contracting, applicable sanctions/export review, IP/licensing review, privacy/data safeguards and lawful payment arrangements. Communication is **asynchronous written English**.
+Each engagement is assessed individually for lawful contracting, applicable sanctions/export controls, IP and licensing rights, privacy/data safeguards, and payment-provider requirements. No work, source transfer, IP transfer or payment proceeds unless the specific engagement and payment route are verified lawful. Communication is **asynchronous written English**.
 
 **Portfolio:** https://github.com/arazvera-technologies/arazvera-engineering-portfolio
 **Detailed service catalog:** [Levels 1–7](https://github.com/arazvera-technologies/arazvera-engineering-portfolio/blob/main/catalog/ARAZVERA_Buyer_Catalog_Levels_1_to_7_20261111_V2.md)
