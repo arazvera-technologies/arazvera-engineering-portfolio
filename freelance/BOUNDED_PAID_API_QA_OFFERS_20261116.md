@@ -1,26 +1,55 @@
-# ARAZVERA | Three fixed-scope paid engineering packages
-**16 November 2026 | Buyer-facing, source-free preliminary offer**
+# ARAZVERA | Bounded Python/API QA pilot scopes
 
-A small, test-backed engineering deliverable without committing to an open-ended software rebuild. We scope and price each engagement in **written English**, with objective acceptance criteria. All example work starts from existing laboratory skills and is adapted only after contracting/payment checks. Lab evidence is **NOT** production customer experience.
+**Public buyer-facing scope guide | revised 11 December 2026**
 
-| Package | Deliverable | Acceptance check | Indicative fixed fee |
-|---|---|---|---|
-| **A. Webhook Reliability QA** | One event contract; malformed signatures, duplicate/replay, retry, failure-path tests and findings | 8–12 named reproducible test cases, defect log, written report; synthetic or authorized staging only | **USD 300–500** |
-| **B. Python/API Data Integrity** | One scoped JSON/CSV input contract, validation/mapping utility, error handling and fixtures | Deterministic tests of valid/invalid inputs and short handover guide; no production ERP migration | **USD 400–800** |
-| **C. n8n Export Safety Audit** | Static inspection of one sanitized n8n workflow JSON for webhook/error/retry and credential-risk patterns | Written risk findings and reproducible checks; no production credentials or live n8n access | **USD 300–600** |
+A small, test-backed engineering deliverable without committing to an open-ended software rebuild. Every engagement begins with a written brief and a review of the proposed inputs, outputs, dependencies and acceptance criteria. Public laboratory evidence is not customer production experience.
 
-**These are indicative quotation bands (not proven market prices, accepted jobs, guaranteed fees or a standing license).** SOW, IP, obligations, date and negotiated price depend on an actual buyer brief. Buyer owns and funds any API/VPS/hosting.
+## Pilot A — Supplier and data preflight
 
-**Public reproducible evidence**
+**Typical scope**
+- Review one agreed CSV/JSON/API input contract.
+- Define required fields, types, identifiers and validation rules.
+- Exercise missing values, duplicates, malformed values and agreed boundary cases.
+- Produce deterministic findings, a reproducible test set and a concise handover.
+
+**Acceptance evidence:** named positive and negative test cases, example reports, known limitations and buyer review.
+
+## Pilot B — API reliability and regression
+
+**Typical scope**
+- Scope one or more documented endpoints or a small integration boundary.
+- Test expected responses, invalid inputs, authentication failures and agreed error cases.
+- Add regression coverage for idempotency, retries or replay protection where applicable.
+- Deliver a minimal reproducible report and technical handover.
+
+**Acceptance evidence:** agreed endpoint contract, reproducible tests, defect/finding log and written buyer acceptance.
+
+## Optional pilot C — Static workflow export review
+
+A source-free review of one sanitized workflow export may be considered where the export can be assessed without live credentials, production access or confidential customer data. Findings and exclusions are agreed before review. This is not a security certification or approval to deploy the workflow.
+
+## Commercial and delivery process
+
+1. Send a short written brief with the problem, stack, sanitized sample and desired outcome.
+2. Confirm technical fit, exclusions, access requirements and acceptance criteria.
+3. Receive a written, scope-specific proposal covering deliverables, milestones, schedule, commercial terms, rights and responsibilities.
+4. Start only after the parties have approved the written agreement and verified that the proposed engagement is legally and operationally permissible.
+5. Review the agreed evidence and handover before acceptance.
+
+**No public hourly rate, fixed project price or preset package fee is offered.** Scope, price and schedule are agreed individually after requirements and delivery dependencies are reviewed. Customer-owned infrastructure, API accounts and third-party licences remain under the customer's control.
+
+## Public evidence
+
 - Portfolio and synthetic labs: https://github.com/arazvera-technologies/arazvera-engineering-portfolio
 - Signed/retryable webhook lab: https://github.com/arazvera-technologies/arazvera-engineering-portfolio/tree/main/projects/06_resilient_webhook_pipeline
 - CSV/SQLite reconciliation lab: https://github.com/arazvera-technologies/arazvera-engineering-portfolio/tree/main/projects/07_data_reconciliation_lab
 - Interactive synthetic demonstration: https://arazvera-technologies.github.io/lab/
-- English backend resume (PDF): https://github.com/arazvera-technologies/arazvera-engineering-portfolio/blob/main/resumes/level-2/ARAZVERA_Level2_Backend_Systems_Resume_EN.pdf
+- English backend resume: https://github.com/arazvera-technologies/arazvera-engineering-portfolio/blob/main/resumes/level-2/ARAZVERA_Level2_Backend_Systems_Resume_EN.pdf
 
-**Written intake email**: contact.arazvera@gmail.com — subject: "Paid API QA enquiry — A / B / C".
-Please send the business issue, stack, sanitized test example, budget and deadline. No credentials or private customer files.
+## Legal and engagement eligibility
 
-**Engagement boundaries**: Responsible engineer physically resides in Tabriz, Iran. Email, issues and PR review only; no phone/video meetings. Before any confidential source review, work, IP transfer or payment, both sides must verify legal engagement and an actually functioning compliant payment mechanism; do not presume USDT is available or legally valid merely because a wallet exists. If payment cannot be lawful and practical, no engagement proceeds. No false address, fake work history or platform circumvention. Independent from AERON and any private internal platform.
+Any cross-border engagement is considered only after the parties verify applicable contracting, export/sanctions, data-protection, source/IP, platform and payment-provider requirements. No payment method, jurisdictional eligibility or platform availability is guaranteed. If a lawful, workable arrangement cannot be confirmed, the engagement will not proceed. No workaround or circumvention is offered.
 
-**Source-license enquiries** are a separate preliminary track, and no private code product is unconditionally sale-ready.
+**Written intake:** contact.arazvera@gmail.com. Include the business issue, technology stack, sanitized example, desired acceptance criteria and preferred timeframe. Do not send credentials, API keys or confidential customer files.
+
+Source licensing is a separate preliminary track. No private source product is unconditionally approved for sale or transfer.
