@@ -18,27 +18,25 @@ ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "reports" / "public-privacy-audit.json"
 
 LOCATION_RE = re.compile(
-    r"(?i)\\b(?:iran|iranian|tabriz|east\\s+azerbaijan(?:\\s+province)?|"
-    r"iran[- ]resident|iran[- ]based|resident\\s+in\\s+iran|based\\s+in\\s+iran)\\b"
+    r"(?i)\b(?:iran|iranian|tabriz|east\s+azerbaijan(?:\s+province)?|"
+    r"iran[- ]resident|iran[- ]based|resident\s+in\s+iran|based\s+in\s+iran)\b"
 )
 PAYMENT_RE = re.compile(
-    r"(?i)\\b(?:USDT|Tether|TronLink)\\b|"
-    r"\\bTRON\\s+(?:TRC20|network|wallet)\\b|"
-    r"\\bcrypto(?:currency)?\\s+(?:payment|settlement|asset)\\b|"
-    r"\\bonly\\s+payment\\s+asset\\b"
+    r"(?i)\b(?:USDT|Tether|TronLink)\b|"
+    r"\bTRON\s+(?:TRC20|network|wallet)\b|"
+    r"\bcrypto(?:currency)?\s+(?:payment|settlement|asset)\b|"
+    r"\bonly\s+payment\s+asset\b"
 )
 PRICE_RE = re.compile(
-    r"(?i)(?:\\b(?:USD|US\\$)\\s*\\$?\\s*\\d[\\d,]*(?:\\.\\d+)?"
-    r"(?:\\s*(?:-|–|—|to)\\s*\\$?\\d[\\d,]*(?:\\.\\d+)?)?"
-    r"(?:\\s*(?:/\\s*h|per\\s+hour|hourly))?|"
-    r"\\$\\s?\\d[\\d,]*(?:\\.\\d+)?"
-    r"(?:\\s*(?:-|–|—|to)\\s*\\$?\\d[\\d,]*(?:\\.\\d+)?)?"
-    r"(?:\\s*(?:/\\s*h|per\\s+hour|hourly))?)"
+    r"(?i)(?:\b(?:USD|US\$)\s*\$?\s*\d[\d,]*(?:\.\d+)?"
+    r"(?:\s*(?:-|–|—|to)\s*\$?\d[\d,]*(?:\.\d+)?)?"
+    r"(?:\s*(?:/\s*h|per\s+hour|hourly))?|"
+    r"\$\s?\d[\d,]*(?:\.\d+)?"
+    r"(?:\s*(?:-|–|—|to)\s*\$?\d[\d,]*(?:\.\d+)?)?"
+    r"(?:\s*(?:/\s*h|per\s+hour|hourly))?)"
 )
-SENSITIVE_RE = re.compile(
-    rf"(?:{LOCATION_RE.pattern})|(?:{PAYMENT_RE.pattern})|(?:{PRICE_RE.pattern})",
-    re.IGNORECASE,
-)
+def has_sensitive(value: str) -> bool:
+    return bool(LOCATION_RE.search(value) or PAYMENT_RE.search(value) or PRICE_RE.search(value))
 
 def classify_replacement(value: str) -> str:
     location = bool(LOCATION_RE.search(value))
@@ -60,7 +58,7 @@ def sanitize_text_file(path: Path) -> bool:
     changed = False
     output = []
     for line in lines:
-        if SENSITIVE_RE.search(line):
+        if has_sensitive(line):
             output.append(classify_replacement(line))
             changed = True
         else:
@@ -99,7 +97,7 @@ def sanitize_docx(path: Path) -> bool:
             continue
         seen.add(id(paragraph._p))
         value = paragraph.text
-        if value and SENSITIVE_RE.search(value):
+        if value and has_sensitive(value):
             paragraph.text = classify_replacement(value)
             changed = True
     if changed:
@@ -115,7 +113,7 @@ def sanitize_pdf(path: Path) -> bool:
         for block in data.get("blocks", []):
             for line in block.get("lines", []):
                 value = "".join(span.get("text", "") for span in line.get("spans", []))
-                if value and SENSITIVE_RE.search(value):
+                if value and has_sensitive(value):
                     rect = fitz.Rect(line["bbox"])
                     rect = rect & page.rect
                     if rect.is_empty:
@@ -179,7 +177,7 @@ def main() -> None:
         scan_files.append(rel)
         if changed:
             changed_files.append(rel)
-        if SENSITIVE_RE.search(text_value):
+        if has_sensitive(text_value):
             remaining.append({"path": rel, "error": "sensitive public disclosure remains after redaction"})
 
     REPORT.parent.mkdir(parents=True, exist_ok=True)
