@@ -27,7 +27,7 @@ The public Hugging Face browser demonstration contains **five simplified indepen
 
 ## Proposed synthetic-only buyer pilot (not yet undertaken)
 
-1. Written verification of buyer identity, intended country, civilian end use and ability to contract and pay a real engineering owner **resident in Iran** under all applicable rules.
+1. Written verification of buyer identity, intended country, civilian end use and ability to contract with the engineering provider under all applicable rules.
 2. One jointly defined battery category, one synthetic supplier export and an explicit, agreed four-table schema mapping.
 3. Agreed positive and negative fixtures, expected findings, deterministic CSV/JSON reports and integrity hashes.
 4. Execution in an approved buyer-owned staging environment, human technical review and written buyer PASS/FAIL acceptance.
