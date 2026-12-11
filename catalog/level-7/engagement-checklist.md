@@ -11,7 +11,7 @@ Before any source evaluation or paid work, the buyer and ARAZVERA should jointly
 5. **Deployment ownership:** Buyer purchases/administers any VPS, API usage, domains, accounts, databases and other paid resources in its own name.
 6. **Security roles:** Who authorizes the tool, reviews approval decisions, administers backups and may access the resulting data?
 7. **IP and rights:** Is the buyer requesting a limited nonexclusive license, customized source, OEM rights or assignment? Terms depend on existing rights/provenance audit.
-8. **Regulatory restrictions:** Have both parties verified lawful cross-border work, source export, data protection, payment channels and sanctions for the seller's **actual residence in Iran**?
+8. **Regulatory restrictions:** Have both parties verified lawful cross-border work, source export, data protection, payment-provider requirements and sanctions for the proposed engagement?
 9. **Collaboration modality:** Buyer explicitly accepts **written-only, asynchronous English** correspondence, written technical explanations and test reports—**no calls, video or live interviews**.
 10. **Commercial milestone:** Agree a paid bounded phase with clear deliverables and written acceptance. Production hardening and support are separately scoped.
 
