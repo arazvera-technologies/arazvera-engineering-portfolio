@@ -10,6 +10,8 @@
 
 All six files were built from documented technical evidence rather than invented previous employers, client contracts, credentials or certifications.
 
+**Public document privacy gate (11 December 2026):** 107 Markdown, text, Word and PDF artifacts were scanned; location, payment-method and numeric rate disclosures were removed from the current public files. [Read the machine-readable audit](../reports/public-privacy-audit.json).
+
 
 **Unified public engineering résumé (Levels 1–7, 11 November 2026):** [PDF](ARAZVERA_Public_Engineering_Profile_Levels_1_to_7_20261111.pdf) · [Editable Markdown](ARAZVERA_Public_Engineering_Profile_Levels_1_to_7_20261111.md) · [Companion catalog](../catalog/ARAZVERA_Engineering_Catalog_Levels_1_to_7_20261111.md). All levels are internal engineering categories; laboratory evidence is not customer acceptance.
 
