@@ -19,6 +19,6 @@ In addition to the public Level 3 capability profile, ARAZVERA retains private, 
 
 **Verification:** a complete sequential private GitHub Actions acceptance run succeeded on 9 November 2026. The private suite reached **107 unit tests**, plus **12 Docker outbox assertions, 19 FastAPI/RLS/worker assertions, 13 JWKS assertions, nine TCP fault-path assertions and 11 alert-delivery assertions**. Each assertion group is lab-specific; no client deployment, independently hosted failover, genuine customer IAM integration or 24/7 external paging is claimed.
 
-These capabilities support **proposed** Level 3 hourly quotes of **$150–$250+**, dependent on scope and qualifications. No claim of an achieved rate, historical client contract or production SLO is made. The full current service and limitations are in the [Level 3 specialist catalog](../../catalog/ARAZVERA_Level3_Specialist_Engineering_Catalog_EN_20261109.md).
+Quote after written scope.
 
 **Contact:** contact.arazvera@gmail.com

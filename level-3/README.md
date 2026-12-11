@@ -53,7 +53,7 @@ The latest recorded private CI passed on **9 November 2026**. These private test
 | **Level 2** | API development, transactional integrations and backend automation | Secure application contracts, tested failure paths and maintainable handover |
 | **Level 3** | Multi-tenant boundaries, recovery integrity and change/incident safeguards | Threat and risk analysis, negative-path acceptance, rollback evidence and controlled release decisions |
 
-**Proposed Level 3 quotation target: USD $150–$250+/hour**, or negotiated milestone pricing. This is **not an achieved rate, external market guarantee, previous invoice or client reference**. Actual price depends on scope, accountability, external costs and client acceptance.
+Quote after written scope.
 
 ## Delivery process
 

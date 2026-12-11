@@ -4,7 +4,7 @@ Companion source: https://github.com/arazvera-technologies/arazvera-engineering-
 Yashar Rastgookhiavi
 Python Backend & API Reliability | Independent Engineering Portfolio
 Founder, ARAZVERA TECHNOLOGIES
-| Tabriz, Iran | Remote, asynchronous written collaboration
+Remote, written-first collaboration.
 Email:
 contact.arazvera@gmail.com |
 Personal GitHub [https://github.com/ARAZVERA]
