@@ -1,6 +1,6 @@
 # Yashar Rastgookhiavi — Python Backend & API Integration
 
-**Independent engineering portfolio · Founder, ARAZVERA TECHNOLOGIES · Tabriz, Iran**
+**Independent engineering portfolio · Founder, ARAZVERA TECHNOLOGIES**
 
 Written-first remote collaboration · [contact.arazvera@gmail.com](mailto:contact.arazvera@gmail.com)
 
@@ -22,4 +22,4 @@ Written-first remote collaboration · [contact.arazvera@gmail.com](mailto:contac
 
 **Working stack:** Python, FastAPI, REST/HTTP, HMAC, PostgreSQL, SQLite, JWT/JWKS lab boundaries, Docker, Git and test automation.
 
-**Handoff:** Written sanitized requirements → documented acceptance cases → bounded test/change → reproducible report → approved delivery. No previous customer production reference, live SLA or pre-cleared source-sale rights are claimed. Legal contracting and payment availability for Iran residence must be confirmed before engagement.
+**Handoff:** Written sanitized requirements → documented acceptance cases → bounded test/change → reproducible report → approved delivery. No previous customer production reference, live SLA or pre-cleared source-sale rights are claimed. Applicable contracting, export/sanctions, data, source-rights and payment-provider eligibility must be confirmed before engagement.
