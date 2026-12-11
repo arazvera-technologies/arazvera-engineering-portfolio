@@ -25,6 +25,6 @@
 
 **Do not imply:** actual paying client employment; independently certified production security, regulated compliance, broad source sale rights, a guaranteed performance SLA or a complete customer-specific integration. Internal Levels 1-7 are engineering categories only, not certifications.
 
-**Remote location and access:** Tabriz, Iran; written-first. Contracting, third-party access and legally permissible payment must be checked before each engagement.
+**Remote collaboration and access:** Written-first. Contracting, third-party access and legally permissible payment must be checked before each engagement.
 
 [Download the whole public resume pack](https://arazvera-technologies.github.io/buyer-lab/downloads/ARAZVERA_Complete_Resume_Pack_20261118.zip) · [General public buyer proof kit](https://arazvera-technologies.github.io/buyer-lab/downloads/ARAZVERA_Public_Engineering_Proof_Kit_20261118.zip) · **contact.arazvera@gmail.com**
