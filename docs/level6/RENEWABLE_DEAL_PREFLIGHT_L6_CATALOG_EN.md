@@ -26,7 +26,7 @@ Possible deliverables: customized schema/rules, validated synthetic fixtures, ne
 ## What this is not
 Not legal, regulatory, financial, grid or technical-project due diligence. No verification of permits, investment returns, contracts, identity or source-document authenticity. No confidential customer data, investor introductions, automatic approvals, financial transactions, hosted platform or partner-specific integration. **No affiliation with or endorsement by any named renewable-energy marketplace is claimed.**
 
-**Delivery and compliance:** ARAZVERA operates from Iran and communicates asynchronously in written English. Contracts, data access, export/licensing and settlement are conditional on lawful eligibility for all parties; no payment is requested at this stage.
+**Delivery and compliance:** ARAZVERA communicates asynchronously in written English. Contracts, data access, export/licensing and settlement are conditional on lawful eligibility for all parties; no payment is requested at this stage.
 
 **Contact:** contact.arazvera@gmail.com
 
