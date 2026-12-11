@@ -32,4 +32,4 @@ Avoid pitching as an independent SOC 2 auditor, full penetration tester, product
 
 ## Proposal rule
 
-State the exact verified commit, which tests were run, limits, expected client access, milestones, deliverables, exclusions, and who signs acceptance. A smaller verified job is more credible than claiming unproven enterprise-scale delivery. Do not add a $100+/hour rate to the resume as though it were achieved.
+State the exact verified commit, which tests were run, limits, expected client access, milestones, deliverables, exclusions, and who signs acceptance. A smaller verified job is more credible than claiming unproven enterprise-scale delivery. Do not publish an unachieved hourly rate as though it were earned.
