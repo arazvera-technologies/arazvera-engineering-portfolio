@@ -112,7 +112,7 @@ These counts refer to different suites; they are not customer deployments. No cl
 
 ## Commercial positioning and engagement method
 
-**Proposed quotation ladder (not achieved income):** Level 1 targets **$30–$80/h** for bounded implementation, Level 2 now targets **$100–$149/h** for complex backend and integrations, and **Level 3 targets $150–$250+/h** for specialist architecture, security boundaries, recovery engineering, incident readiness and accountable risk controls. These are proposed quote ranges, not verified market prices, historical contracts or guaranteed earnings.
+**Commercial scope:** Levels 1–3 are internal engineering categories, not published rate bands. Every engagement is scoped individually after written requirements, acceptance criteria, legal eligibility and delivery dependencies are reviewed. A written proposal defines milestones, deliverables, exclusions, schedule, rights and commercial terms.
 
 **Commercial process:** Level 3 assignments are scoped individually after written requirements, authorized test boundaries, client infrastructure, delivery evidence and acceptance criteria are reviewed. A written proposal defines milestones, deliverables, exclusions, schedule, rights and commercial terms. No public hourly rate or fixed project price is offered; larger engagements must not be represented as already production-validated.
 
