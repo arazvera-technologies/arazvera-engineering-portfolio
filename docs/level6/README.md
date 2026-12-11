@@ -11,6 +11,6 @@ Public capability documents only. **Synthetic laboratory evidence is not custome
 
 [General Level 6 technical profile](ARAZVERA_Level6_Technical_Profile_EN.md) · [General Level 6 catalog](ARAZVERA_Level6_Public_Capability_Catalog_EN.md)
 
-Source code and proprietary build assets are excluded from this public repository. No IP license, customer relationship, source disclosure, paid engagement or certified compliance is implied. Every commercial engagement requires a written scope, acceptance criteria, access approvals and lawful contracting/payment eligibility review. **ARAZVERA is resident in Iran and communicates via written English only.**
+Source code and proprietary build assets are excluded from this public repository. No IP license, customer relationship, source disclosure, paid engagement or certified compliance is implied. Every commercial engagement requires a written scope, acceptance criteria, access approvals and verification of applicable contracting, export, data, IP and payment-provider requirements. Collaboration is in written English only.
 
 **Contact:** contact.arazvera@gmail.com

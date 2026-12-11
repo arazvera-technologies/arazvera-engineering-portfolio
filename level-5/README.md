@@ -30,7 +30,7 @@ A recent lab implements a **localhost-only HTTP interceptor** for a narrow MCP 2
 
 We can evaluate non-exclusive source licensing, OEM/white-label rights, exclusive IP assignment, and scoped engineering delivery as **separate commercial models**. All require written technical acceptance, verifiable ownership and third-party licensing review, and applicable legal/export/payment compliance. No rights are granted by this public overview.
 
-Commercial discussions are conducted **asynchronously in writing in English**. The seller is based in Iran; geography, platform eligibility and legal settlement conditions must be assessed transparently. Published list prices are intentionally omitted because no current Level 5 selling price is validated.
+Remote, written-first collaboration.
 
 **[Capability catalog](../catalog/LEVEL5_AGENT_GOVERNANCE_CAPABILITIES_EN_20261110.md)** | **[Evidence and limitations](../docs/LEVEL5_VERIFICATION_NOTES_20261110.md)**
 

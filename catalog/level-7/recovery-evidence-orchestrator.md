@@ -32,8 +32,9 @@ Paid isolated recovery testing, a narrowly scoped SQLite verifier, or
 further database-specific engineering after the buyer supplies permitted
 infrastructure and written acceptance criteria.
 
-Owner resident in Iran; legal/contract/export/payment review before any
-licence or source transfer. Written asynchronous English only.
+Applicable legal, contract, export, data, source-rights and payment-provider
+review is required before any licence or source transfer. Written asynchronous
+English only.
 
 **Contact:** contact.arazvera@gmail.com
 

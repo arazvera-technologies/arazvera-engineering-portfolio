@@ -3,7 +3,7 @@ Companion source: https://github.com/arazvera-technologies/arazvera-engineering-
 
 ARAZVERA TECHNOLOGIES
 Reliable Python systems. Testable integrations. Controlled automation.
-Independent engineering studio | Tabriz, Iran | Written-first remote collaboration
+Remote, written-first collaboration.
 Contact:
 contact.arazvera@gmail.com |
 GitHub & public code [https://github.com/arazvera-technologies/arazvera-engineering-portfolio]
@@ -82,7 +82,7 @@ A controlled four-step engagement
 Scope boundary:
 All example results above are laboratory or public synthetic evidence,
 not references to paid customer deployments
-. No formal regulatory certification, guaranteed SLA, unrestricted source-code licence, or production-ready integration is implied. Contracting with an Iran-resident engineering studio is subject to applicable legal and platform eligibility.
+Remote, written-first collaboration.
 Contact:
 contact.arazvera@gmail.com |
 Explore the seven-test interactive engineering lab [https://arazvera-technologies.github.io/buyer-lab/]

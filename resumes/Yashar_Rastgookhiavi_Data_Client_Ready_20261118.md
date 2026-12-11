@@ -1,6 +1,6 @@
 # Yashar Rastgookhiavi — Data Integration & PostgreSQL Reliability
 
-**Independent engineering portfolio · ARAZVERA TECHNOLOGIES · Tabriz, Iran**
+**Independent engineering portfolio · ARAZVERA TECHNOLOGIES**
 
 Written-first remote collaboration · [contact.arazvera@gmail.com](mailto:contact.arazvera@gmail.com)
 
@@ -22,4 +22,4 @@ Written-first remote collaboration · [contact.arazvera@gmail.com](mailto:contac
 
 **Working stack:** Python, CSV/JSON, PostgreSQL 16, SQL, FastAPI, Docker disposable databases, versioned tests and written runbooks.
 
-**Handoff:** Explicit mapping & sanitized test cases → safe test and negative-case report → bounded implementation → written acceptance. No previous production client reference, regulatory certification, resale permissions or payment approval is asserted. Actual contract/payments for Iran residence must be verified first.
+**Handoff:** Explicit mapping & sanitized test cases → safe test and negative-case report → bounded implementation → written acceptance. No previous production client reference, regulatory certification, resale permissions or payment approval is asserted. Applicable contracting, export/sanctions, data, source-rights and payment-provider eligibility must be verified first.

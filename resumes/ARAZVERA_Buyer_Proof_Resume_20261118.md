@@ -1,7 +1,7 @@
 # ARAZVERA TECHNOLOGIES
 ## Reliable Python systems. Testable integrations. Controlled automation.
 
-**Independent engineering studio | Tabriz, Iran | Written-first remote collaboration**  
+**Independent engineering studio | Written-first remote collaboration**  
 **Contact:** contact.arazvera@gmail.com | [GitHub & public code](https://github.com/arazvera-technologies/arazvera-engineering-portfolio) | [Live engineering lab](https://arazvera-technologies.github.io/buyer-lab/) | [Two-page project evidence](https://github.com/arazvera-technologies/arazvera-engineering-portfolio/blob/main/resumes/ARAZVERA_Selected_Engineering_Cases_20261118.pdf)
 
 ### Engineering proposition
@@ -39,6 +39,6 @@ We start with a versioned private engineering foundation where it fits, then imp
 **3. Evidence-backed build** - develop authorized adapters and regression, permission, failure and environment tests.  
 **4. Handover** - deliver only contracted source or artifacts, configuration templates, reproducible results and runbooks after acceptance.
 
-**Scope boundary:** All example results above are laboratory or public synthetic evidence, **not references to paid customer deployments**. No formal regulatory certification, guaranteed SLA, unrestricted source-code licence, or production-ready integration is implied. Contracting with an Iran-resident engineering studio is subject to applicable legal and platform eligibility.
+**Scope boundary:** All example results above are laboratory or public synthetic evidence, **not references to paid customer deployments**. No formal regulatory certification, guaranteed SLA, unrestricted source-code licence, or production-ready integration is implied. Any engagement is subject to applicable legal, platform, export/sanctions, data, source-rights and payment-provider eligibility.
 
 **Contact:** contact.arazvera@gmail.com | **[Explore the seven-test interactive engineering lab](https://arazvera-technologies.github.io/buyer-lab/)** | **[View 44-SKU public evidence ledger](https://arazvera-technologies.github.io/buyer-lab/evidence_ledger_44.md)**

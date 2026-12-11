@@ -46,7 +46,7 @@ verification. Production SSO, real third-party tools, industrial data,
 multi-host operations and SLAs are buyer-dependent separate engineering.
 
 ### Contract conditions
-The contractor genuinely resides in Iran; every transaction is subject to
+Remote, written-first collaboration.
 lawful source ownership/licensing, applicable export/sanctions, customer data
 and permitted payment eligibility. Any customer deployment VPS, API or
 licence is purchased directly by the customer. **Communication is entirely

@@ -23,6 +23,6 @@ Designed and tested an offline **Renewable Deal Preflight v0.1** technical labor
 ### Delivery safeguards
 No unsupervised investor recommendation, investor contact, transaction, confidential data processing or automatic approval. No legal conformity, financial feasibility or authenticated document validation is provided by the offline demo. A commissioned implementation would require a customer-specific contract, security/data handling requirements, independent testing and sign-off.
 
-**Location:** Iran. **Communication:** written English only. **Contact:** contact.arazvera@gmail.com
+**Communication:** written English only. **Contact:** contact.arazvera@gmail.com
 
 [Product buyer catalog](RENEWABLE_DEAL_PREFLIGHT_L6_CATALOG_EN.md) · [Level 6 index](README.md)

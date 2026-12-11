@@ -3,7 +3,7 @@
 **ARAZVERA TECHNOLOGIES | Services track | 11 November 2026**
 **Contact:** contact.arazvera@gmail.com | [Engineering profile](../resumes/ARAZVERA_Client_Engineering_Profile_20261111_V2.md) | [Full service catalog, Levels 1–7](../catalog/ARAZVERA_Buyer_Catalog_Levels_1_to_7_20261111_V2.md)
 
-**Start with a small paid assignment:** [Three bounded Python/API QA packages and indicative quotations](BOUNDED_PAID_API_QA_OFFERS_20261116.md). Every proposal depends on written scope, acceptance criteria and legal contracting/payment eligibility.
+**Start with a bounded engineering pilot:** [Review the available Python/API QA pilot scopes and request a written quote](BOUNDED_PAID_API_QA_OFFERS_20261116.md). Every proposal depends on written scope, acceptance criteria and legal eligibility.
 
 ## Your project does not have to start from zero
 
@@ -48,9 +48,9 @@ The same workflow can be used for data imports, agent-tool controls, supplier-re
 
 **Public evidence:** [Nine synthetic, runnable case studies](../README.md#featured-engineering-case-studies) and [GitHub Actions](https://github.com/arazvera-technologies/arazvera-engineering-portfolio/actions). Private code stays private unless a separate lawful written licence authorizes transfer.
 
-## Location, payment and legal eligibility
+## Legal and engagement eligibility
 
-The responsible service provider is **resident in Iran**. **USDT is the only payment asset the provider is willing to consider**, and only where the specific work, parties and payment are independently confirmed to be legally permissible and compliant with issuer/platform restrictions. [Tether's terms](https://tether.to/en/legal/) identify Iran as a prohibited jurisdiction for its services; no USDT transfer or service availability is assumed. **Do not send any payment or source material.** If no compliant USDT arrangement is available, we will not enter the contract or use an alternate currency or circumvention. Payment details and written customer acceptance terms are agreed only after compliance review.
+Any cross-border engagement is considered only after the parties verify applicable contracting, export/sanctions, data-protection, source/IP, platform and payment-provider requirements. No payment method, jurisdictional eligibility or platform availability is guaranteed. If a lawful, workable arrangement cannot be confirmed, the engagement will not proceed. No workaround or circumvention is offered. Customer-owned infrastructure, API accounts and third-party licences remain under the customer's control.
 
 ## Request a freelance adaptation proposal
 
@@ -58,4 +58,4 @@ Email **contact.arazvera@gmail.com** with the subject **Freelance engineering �
 
 **Different commercial track:** [Existing-source product licensing](../sales/README.md) is a separate enquiry, without bespoke engineering included.
 
-**Boundaries:** Levels 1–7 are internal service categories, not third-party certifications. Lab tests are not customer-production evidence. Any international work requires lawful contracting, licensing, export/sanctions and payment checks. Collaboration is in asynchronous written English. These projects are technically independent of AERON and unrelated Iran-focused work.
+**Boundaries:** Levels 1–7 are internal service categories, not third-party certifications. Lab tests are not customer-production evidence. Any international work requires lawful contracting, licensing, export/sanctions and payment checks. Collaboration is in asynchronous written English. These projects are technically independent of AERON and unrelated internal projects.

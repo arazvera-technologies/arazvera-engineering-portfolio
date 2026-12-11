@@ -36,7 +36,7 @@ Potential enterprise customer profiles: AI platform owners, CISOs/AppSec, intern
 
 Transaction models to evaluate separately: non-exclusive internal-use source license; OEM or white-label agreement; exclusive IP assignment; scoped technical integration services. Terms, pricing, delivery scope and rights require explicit negotiated written agreement. **No verified Level 5 sale price or customer purchase has been established**, and no transfer of source is authorized by this catalog.
 
-Cross-border export, sanctions/platform policies and lawful settlement for the actual Iran-based owner must be checked before any offer or exchange. No live calls, video meetings or audio production are required for initial written review.
+Before any offer or exchange, the parties must verify applicable cross-border contracting, export/sanctions, platform, data, source-rights and payment-provider requirements. No payment method or transaction eligibility is guaranteed. No live calls, video meetings or audio production are required for initial written review.
 
 Email: contact.arazvera@gmail.com
 

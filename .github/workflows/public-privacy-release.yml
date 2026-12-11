@@ -1,0 +1,51 @@
+name: Public Privacy Release Gate
+
+on:
+  push:
+    branches:
+      - privacy/freelance-readiness-20261211
+    paths:
+      - "tools/public_privacy_release.py"
+      - "README.md"
+      - "freelance/**"
+      - "sales/**"
+      - "catalog/**"
+      - "docs/**"
+      - "resumes/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sanitize-public-artifacts:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout branch
+        uses: actions/checkout@v4
+        with:
+          ref: privacy/freelance-readiness-20261211
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install document sanitizers
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pymupdf python-docx
+      - name: Redact and audit public documents
+        run: python tools/public_privacy_release.py
+      - name: Commit sanitized binary/text artifacts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No additional redactions required."
+            exit 0
+          fi
+          git commit -m "Sanitize public PDFs and editable documents"
+          git push origin privacy/freelance-readiness-20261211

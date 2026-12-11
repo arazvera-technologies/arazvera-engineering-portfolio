@@ -34,9 +34,9 @@ existing authenticated tool environment* with detailed negative-path tests
 and written acceptance criteria. Limited private source rights subject to
 IP/contract review.
 
-Owner resides in Iran; all participation subject to lawful export,
-contract and payment eligibility. Written English/asynchronous only.
-No video/voice interviews.
+All participation is subject to applicable export, contract, data, source-rights
+and payment eligibility. Written English/asynchronous only. No video/voice
+interviews.
 
 **Contact:** contact.arazvera@gmail.com
 

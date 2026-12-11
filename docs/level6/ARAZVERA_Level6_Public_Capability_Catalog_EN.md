@@ -76,4 +76,4 @@ Commission CRA reporting guidance: https://digital-strategy.ec.europa.eu/en/poli
 
 EBA DORA register preparations: https://www.eba.europa.eu/activities/direct-supervision-and-oversight/digital-operational-resilience-act/preparation-dora-application
 
-**Written-only inquiries:** contact.arazvera@gmail.com. The project owner operates in Iran; every cross-border engagement must satisfy applicable contracting, export, data and payment requirements.
+**Written-only inquiries:** contact.arazvera@gmail.com. Every cross-border engagement must satisfy applicable contracting, export, data, IP and payment-provider requirements.

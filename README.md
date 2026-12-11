@@ -16,14 +16,14 @@
 
 **[Choose from 44 audited private-source engineering starters](catalog/ARAZVERA_44_ENGINEERING_STARTERS_BUYER_SELECTOR_20261118.md).** [Final 44-suite test evidence](https://arazvera-technologies.github.io/buyer-lab/evidence_final_20261118.md) · [Source-free evidence ledger](https://arazvera-technologies.github.io/buyer-lab/evidence_ledger_44.md): **858 passing selected test executions across all 44 selected source suites**; no skips in their latest selected runs. Some bundled suites repeat tests, so 858 is not a count of unique tests. The earlier 714/36 result with partial or blocked suites is a preserved historical checkpoint, **not the latest status**. These are laboratory results, **not** production acceptance or commercial source-sale approvals.
 
-**Small paid first project?** [View three bounded Python/API QA packages with indicative USD 300–800 quotations](freelance/BOUNDED_PAID_API_QA_OFFERS_20261116.md). Send a written brief to contact.arazvera@gmail.com; eligibility for legally permitted contracting/payment with a Tabriz, Iran resident is checked before work.
+**Start with a bounded engineering pilot?** [Review the available Python/API QA pilot scopes and request a written quote](freelance/BOUNDED_PAID_API_QA_OFFERS_20261116.md). Send a written brief to contact.arazvera@gmail.com; scope, commercial terms and any cross-border eligibility are reviewed before work.
 
 ## Two distinct ways to work with ARAZVERA
 
 - **[Freelance engineering — customize our tested foundations for your requirements](freelance/README.md):** we adapt, extend, integrate and test existing Python/API/AI/data modules against your written requirements and agreed acceptance criteria. This is a client-specific service; a deployment or full source transfer is not automatic.
 - **[Existing-source product licensing — separate enquiries](sales/README.md):** potential licence of an identified private software asset, without custom development included. Source transfer is subject to ownership, security, legal and payment approval; it is not yet an unconditional sale offer.
 
-These two commercial tracks have separate scope, deliverables, IP terms and proposals. Neither is connected to AERON or unrelated Iran-focused projects.
+These two commercial tracks have separate scope, deliverables, IP terms and proposals. Neither is connected to AERON or unrelated internal projects.
 
 ## Level 6 specialist catalog and current renewable energy offering
 
@@ -66,7 +66,7 @@ Specialist assignments include **FastAPI/PostgreSQL tenant-boundary hardening, t
 
 **[Level 3 specialist overview](level-3/README.md)** | **[Full service catalog (PDF)](catalog/ARAZVERA_Level3_Specialist_Engineering_Catalog_EN_20261109.pdf)** | **[Capability résumé (PDF)](resumes/level-3/ARAZVERA_Level3_Backend_Reliability_Specialist_Profile_EN_20261109.pdf)**
 
-**Commercial positioning:** Level 3 proposed specialist quotations start at **USD $150–$250+/hour**, subject to scope, client validation and negotiated acceptance. This is a target range only; it is *not* an achieved contract rate or guaranteed market price.
+**Commercial positioning:** Level 3 work is quoted only after written requirements, acceptance criteria, legal eligibility and delivery scope are reviewed. No public hourly rate or fixed project price is offered.
 
 ## Featured engineering case studies
 

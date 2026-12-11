@@ -20,4 +20,4 @@ A prototype validation schema; synthetic CSV/JSON test fixture; supplier record 
 
 **Important:** The internal levels are company engineering categories, not industry accreditations. No certified DORA/CRA compliance, EU Battery Passport issuance, actual ERP integration or paid client acceptance is claimed.
 
-**[Download public proof kit](https://arazvera-technologies.github.io/buyer-lab/downloads/ARAZVERA_Public_Engineering_Proof_Kit_20261118.zip)** | **contact.arazvera@gmail.com** | Tabriz, Iran; written remote scoping subject to applicable law and payment eligibility.
+**[Download public proof kit](https://arazvera-technologies.github.io/buyer-lab/downloads/ARAZVERA_Public_Engineering_Proof_Kit_20261118.zip)** | **contact.arazvera@gmail.com** | Written remote scoping, subject to applicable law, rights and payment eligibility.
