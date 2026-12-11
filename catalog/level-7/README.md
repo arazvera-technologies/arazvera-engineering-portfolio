@@ -51,11 +51,11 @@ separate technical projects with their own verification, contracts and prices.
 
 ## Operating constraints
 
-The owner and developer genuinely resides in **Iran**. Both parties must
-confirm permitted contracting, export/sanctions obligations, data processing,
-source rights and legally allowed payment *before* transfer. No payment
-instrument is suggested as a workaround. Customer owns and pays for any
-production server, API account and third-party licences.
+Before any engagement or source transfer, both parties must confirm applicable
+contracting, export/sanctions obligations, data processing, source rights and
+payment-provider eligibility. No payment method or workaround is implied.
+Customer owns and pays for any production server, API account and third-party
+licences.
 
 Technical collaboration is **English asynchronous writing only**, based on
 real specifications, tests, technical documentation and AI-assisted English
