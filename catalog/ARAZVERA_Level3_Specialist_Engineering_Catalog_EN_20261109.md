@@ -114,7 +114,7 @@ These counts refer to different suites; they are not customer deployments. No cl
 
 **Proposed quotation ladder (not achieved income):** Level 1 targets **$30–$80/h** for bounded implementation, Level 2 now targets **$100–$149/h** for complex backend and integrations, and **Level 3 targets $150–$250+/h** for specialist architecture, security boundaries, recovery engineering, incident readiness and accountable risk controls. These are proposed quote ranges, not verified market prices, historical contracts or guaranteed earnings.
 
-**Illustrative Level 3 fixed-scope proposals:** architecture/risk discovery **$3,000–$7,500**, tenant-boundary and reliability hardening **$9,000–$25,000**, and controlled recovery/change assurance **$18,000–$60,000**, subject to scope, client infrastructure, authorized testing, delivery proof, and separately priced third-party costs. Larger engagements must not be sold as already production-validated. Quote milestones and deliverables in writing, not just a model rate.
+**Commercial process:** Level 3 assignments are scoped individually after written requirements, authorized test boundaries, client infrastructure, delivery evidence and acceptance criteria are reviewed. A written proposal defines milestones, deliverables, exclusions, schedule, rights and commercial terms. No public hourly rate or fixed project price is offered; larger engagements must not be represented as already production-validated.
 
 Each engagement requires written scope and acceptance criteria, lawful client access, customer-owned credentials, controlled staging, negative-path tests, evidence capture, and independent client approval before any production change.
 
