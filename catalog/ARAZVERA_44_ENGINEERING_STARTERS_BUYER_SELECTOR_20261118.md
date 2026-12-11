@@ -100,6 +100,6 @@ These later capability families have their own separate technical baselines; do 
 
 **No unsupervised production access, customer credentials or proprietary GitHub source are published in this catalog.**
 
-**Written enquiries:** contact.arazvera@gmail.com | Based in Tabriz, Iran. Contracting and payment only where lawful and feasible; written English collaboration without mandatory calls.
+**Written enquiries:** contact.arazvera@gmail.com | Remote, written English collaboration. Contracting, licensing and payment proceed only where lawful and feasible.
 
 [Combined Levels 1–7 résumé (PDF)](https://github.com/arazvera-technologies/arazvera-engineering-portfolio/blob/main/resumes/ARAZVERA_Public_Engineering_Profile_Levels_1_to_7_20261111.pdf) · [Full Levels 1–7 catalog (PDF)](https://github.com/arazvera-technologies/arazvera-engineering-portfolio/blob/main/catalog/ARAZVERA_Engineering_Catalog_Levels_1_to_7_20261111.pdf)
