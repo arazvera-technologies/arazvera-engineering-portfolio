@@ -38,9 +38,10 @@ A bounded paid supplier intake/reconciliation adapter to the customer's
 approved schema, synthetic examples and acceptance tests. Separate
 technical scope for real integration and support.
 
-Owner based in Iran; buyer-specific lawful contracting/payment/export and
-source-rights review required. English written-only collaboration, no
-phone/video. Buyer funds and owns required servers and APIs.
+Buyer-specific contracting, export, data, payment-provider and source-rights
+review is required before an engagement or source transfer. English
+written-only collaboration, no phone/video. Buyer funds and owns required
+servers and APIs.
 
 **Contact:** contact.arazvera@gmail.com
 
