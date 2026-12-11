@@ -32,7 +32,7 @@ A narrowly scoped paid engineering pilot may include documented input/output sch
 
 Our commercial scope is structured around written milestones, explicit security and data handling, source-licensing review and realistic support boundaries. We provide technical responses and project coordination **in written English only**.
 
-**Location/eligibility:** The engineering owner operates from Iran. Work, software export, payment, licensing and access must be lawful for all parties; eligibility must be confirmed before an agreement. No video/audio calls or representations of another location.
+**Eligibility:** Work, software export, payment, licensing and access must be lawful for all parties; applicable requirements are verified before an agreement. No video/audio calls or representations of another location.
 
 ## Disclosure
 
